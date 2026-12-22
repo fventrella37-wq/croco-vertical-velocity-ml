@@ -12,7 +12,7 @@ joblib
 torch
 psutil
 pyproj
-# figure of the network architecture (scripts/fig_arch_agu_v5.py)
+# figure of the network architecture (fig_arch_agu.py)
 pillow
 cairosvg
 # notebooks
