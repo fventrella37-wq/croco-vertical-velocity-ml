@@ -1,0 +1,38 @@
+{
+  "title": "croco-vertical-velocity-ml: Code, trained models and results",
+  "upload_type": "software",
+  "description": "<p>Python code, trained models and results for predicting the vertical ocean velocity w from the near-surface horizontal velocity (u, v) in the output of the CROCO ocean model, with a per-level linear regression and a depth-conditional convolutional neural network (FiLM). See README.md for the content and the instructions.</p>",
+  "creators": [
+    {
+      "name": "Ventrella, Francesco Michele",
+      "affiliation": "IFISC (CSIC-UIB)",
+      "orcid": "0000-0001-7367-1444"
+    },
+    {
+      "name": "López, Cristóbal",
+      "affiliation": "IFISC (CSIC-UIB)",
+      "orcid": "0000-0002-3445-4284"
+    },
+    {
+      "name": "Hernández-García, Emilio",
+      "affiliation": "IFISC (CSIC-UIB)",
+      "orcid": "0000-0002-9568-8287"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "CROCO",
+    "vertical velocity",
+    "Alboran Sea",
+    "machine learning",
+    "submesoscale"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25524262",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}
